@@ -1,8 +1,8 @@
 # Smart Campus Parking - Exercise 5 Submission
 
 ## Team Details
-* **Student 1:** Bashar Haj | [ID]
-* **Student 2:** Ehsan Shbetat | [ID]
+* **Student 1:** Bashar Haj | 214547374
+* **Student 2:** Ehsan Shbetat | 325503514
 * **Group:** 10
 * **Course:** 61756 - Software Engineering Methods, Braude College of Engineering, Karmiel
 
